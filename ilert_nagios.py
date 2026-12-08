@@ -20,7 +20,7 @@ from xml.sax.saxutils import quoteattr
 import argparse
 import io
 
-PLUGIN_VERSION = "1.7"
+PLUGIN_VERSION = "1.7.2"
 
 
 def persist_event(api_key, directory, payload):
